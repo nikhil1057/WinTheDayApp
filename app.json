@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Winday",
+    "slug": "winday",
+    "scheme": "winday",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0c0c0f"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.winday.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0c0c0f"
+      },
+      "package": "com.winday.app"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-dev-client",
+        {
+          "launchMode": "most-recent"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#a78bfa"
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}
